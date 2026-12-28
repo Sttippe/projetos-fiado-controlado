@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiado Controlado — Controle de fiado para pequenos comércios</title>
+<meta name="description" content="Aplicativo web simples para controlar o fiado do seu comércio: clientes, saldos, vencimentos e pagamentos.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="container topo-inner">
+    <div class="logo">📒 Fiado <strong>Controlado</strong></div>
+    <span class="selo-demo">Demonstração — dados fictícios</span>
+  </div>
+</header>
+
+<main class="container">
+  <section class="painel" aria-label="Resumo">
+    <article class="card destaque">
+      <span class="card-rotulo">Total a receber</span>
+      <strong class="card-valor" id="totalReceber">R$ 0,00</strong>
+      <span class="card-extra" id="totalClientes"></span>
+    </article>
+    <article class="card alerta">
+      <span class="card-rotulo">Vencidos</span>
+      <strong class="card-valor" id="totalVencidos">R$ 0,00</strong>
+      <span class="card-extra" id="qtdVencidos"></span>
+    </article>
+    <article class="card ok">
+      <span class="card-rotulo">Recebido no mês</span>
+      <strong class="card-valor" id="totalRecebidoMes">R$ 0,00</strong>
+      <span class="card-extra" id="qtdPagamentosMes"></span>
+    </article>
+  </section>
+
+  <section class="acoes">
+    <button class="btn primario" id="btnNovaVenda">+ Venda fiado</button>
+    <button class="btn" id="btnNovoPagamento">Registrar pagamento</button>
+    <button class="btn" id="btnNovoCliente">Novo cliente</button>
+  </section>
+
+  <section class="busca">
+    <input type="search" id="busca" placeholder="Buscar cliente pelo nome..." aria-label="Buscar cliente">
+    <select id="filtroStatus" aria-label="Filtrar por status">
+      <option value="todos">Todos</option>
+      <option value="vencido">Vencidos</option>
+      <option value="em-dia">Em dia</option>
+      <option value="quitado">Quitados</option>
+    </select>
+  </section>
+
+  <section aria-label="Clientes">
+    <h2>Clientes</h2>
+    <ul class="lista" id="listaClientes"></ul>
+    <p class="vazio" id="listaVazia" hidden>Nenhum cliente encontrado.</p>
+  </section>
+
+  <section aria-label="Movimentações recentes">
+    <h2>Movimentações recentes</h2>
+    <ul class="lista movimentacoes" id="listaMovimentacoes"></ul>
+  </section>
+
+  <footer class="rodape">
+    <p>Dados salvos apenas neste navegador (localStorage). <button class="link" id="btnRestaurar">Restaurar dados de demonstração</button></p>
+  </footer>
+</main>
+
+<dialog id="modal">
+  <form method="dialog" id="formModal">
+    <h3 id="modalTitulo"></h3>
+    <div id="modalCampos"></div>
+    <div class="modal-acoes">
+      <button type="button" class="btn" id="btnCancelar">Cancelar</button>
+      <button type="submit" class="btn primario" id="btnSalvar">Salvar</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
