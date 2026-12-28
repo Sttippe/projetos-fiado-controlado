@@ -4,8 +4,9 @@ Site estático do serviço **Fiado Controlado**: organização de fiado, WhatsAp
 planilhas de controle e apps simples para pequenos comércios, com atendimento online
 para todo o Brasil.
 
-<!-- Screenshot: adicione aqui uma captura de tela da página inicial -->
-<!-- ![Site do Fiado Controlado](screenshot.png) -->
+Visual dark premium (verde profundo + acento lima), tipografia Sora/Inter, mockup do
+painel feito só com CSS, animações ao rolar e layout responsivo — HTML/CSS/JS puro,
+sem frameworks e sem etapa de build.
 
 ## Sobre o serviço
 
@@ -18,21 +19,24 @@ para todo o Brasil.
 
 ## Seções da página
 
-- Hero com chamada para o Instagram [@fiadocontrolado](https://www.instagram.com/fiadocontrolado/)
-- Problemas comuns do pequeno comércio (caderninho, WhatsApp sem catálogo, falta de controle)
-- Serviços oferecidos
+- Hero com mockup do painel em CSS e chamada para o Instagram [@fiadocontrolado](https://www.instagram.com/fiadocontrolado/)
+- O problema do caderninho (dúvida de pagamento, WhatsApp sem catálogo, fim de mês no escuro)
+- Antes/depois visual: caderno bagunçado × controle organizado
+- Serviços oferecidos (4 cartões numerados)
 - Como funciona, em 3 passos
-- Preço e condições
-- Dúvidas frequentes
+- Preço em destaque, com selo “preço de começo” e divisão entrada/entrega
+- Dúvidas frequentes (accordion)
+- CTA final: comentar **QUERO** ou chamar na DM
+
+> Todos os valores e clientes exibidos no mockup e no antes/depois são **exemplos
+> ilustrativos**, marcados como exemplo na página. Não há depoimentos.
 
 ## Como rodar
 
-Não precisa instalar nada. Clone o repositório e abra o `index.html` no navegador:
+Não precisa instalar nada. Abra o `index.html` no navegador ou sirva a pasta:
 
 ```bash
-git clone <url-do-repositorio>
 cd fiado-controlado-site
-# abra o index.html no navegador, ou sirva com um servidor simples:
 python3 -m http.server 8000
 # depois acesse http://localhost:8000
 ```
@@ -42,17 +46,20 @@ Para publicar, basta hospedar os arquivos em qualquer serviço de site estático
 
 ## Stack
 
-- HTML5 semântico com meta tags de SEO
-- CSS puro (variáveis, grid/flexbox, responsivo, mobile-first)
-- JavaScript puro, sem frameworks e sem etapa de build
+- HTML5 semântico com meta tags de SEO/Open Graph e link “pular para o conteúdo”
+- CSS puro (variáveis, grid/flexbox, glassmorphism leve, gradientes radiais,
+  responsivo, `prefers-reduced-motion`, foco visível)
+- JavaScript puro: IntersectionObserver (revelação ao rolar, gráfico e contadores),
+  FAQ exclusivo, brilho que segue o cursor e inclinação sutil do mockup
+- Fontes via Google Fonts (Sora + Inter), com fallback para fontes do sistema
 
 ## Estrutura
 
 ```
 fiado-controlado-site/
 ├── index.html   # página institucional completa
-├── style.css    # visual verde/branco, responsivo
-├── script.js    # ano do rodapé e rolagem suave
+├── style.css    # visual dark premium verde/lima, responsivo
+├── script.js    # animações, contadores, FAQ e microinterações
 └── README.md
 ```
 

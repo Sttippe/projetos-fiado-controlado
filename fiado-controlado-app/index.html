@@ -5,53 +5,117 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fiado Controlado — Controle de fiado para pequenos comércios</title>
 <meta name="description" content="Aplicativo web simples para controlar o fiado do seu comércio: clientes, saldos, vencimentos e pagamentos.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#04120b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="brilho brilho-1" aria-hidden="true"></div>
+<div class="brilho brilho-2" aria-hidden="true"></div>
+
 <header class="topo">
   <div class="container topo-inner">
-    <div class="logo">📒 Fiado <strong>Controlado</strong></div>
-    <span class="selo-demo">Demonstração — dados fictícios</span>
+    <div class="logo">
+      <span class="logo-marca" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="m9 10 2 2 4-4"/></svg>
+      </span>
+      <span class="logo-texto">Fiado <strong>Controlado</strong>
+        <small>Controle para pequenos comércios</small>
+      </span>
+    </div>
+    <span class="selo-demo"><span class="selo-ponto" aria-hidden="true"></span>Demonstração — dados fictícios</span>
   </div>
 </header>
 
 <main class="container">
+  <section class="hero">
+    <h1>Seu fiado, <span class="hero-destaque">sob controle.</span></h1>
+    <p>Quem deve, quanto deve, o que venceu e quanto já entrou — sem caderninho, direto do celular.</p>
+  </section>
+
   <section class="painel" aria-label="Resumo">
     <article class="card destaque">
-      <span class="card-rotulo">Total a receber</span>
+      <div class="card-topo">
+        <span class="card-rotulo">Total a receber</span>
+        <span class="card-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg>
+        </span>
+      </div>
       <strong class="card-valor" id="totalReceber">R$ 0,00</strong>
       <span class="card-extra" id="totalClientes"></span>
     </article>
     <article class="card alerta">
-      <span class="card-rotulo">Vencidos</span>
+      <div class="card-topo">
+        <span class="card-rotulo">Vencidos</span>
+        <span class="card-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </span>
+      </div>
       <strong class="card-valor" id="totalVencidos">R$ 0,00</strong>
       <span class="card-extra" id="qtdVencidos"></span>
     </article>
     <article class="card ok">
-      <span class="card-rotulo">Recebido no mês</span>
+      <div class="card-topo">
+        <span class="card-rotulo">Recebido no mês</span>
+        <span class="card-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+        </span>
+      </div>
       <strong class="card-valor" id="totalRecebidoMes">R$ 0,00</strong>
       <span class="card-extra" id="qtdPagamentosMes"></span>
     </article>
   </section>
 
-  <section class="acoes">
-    <button class="btn primario" id="btnNovaVenda">+ Venda fiado</button>
-    <button class="btn" id="btnNovoPagamento">Registrar pagamento</button>
-    <button class="btn" id="btnNovoCliente">Novo cliente</button>
+  <section class="acoes" aria-label="Ações rápidas">
+    <button class="btn primario" id="btnNovaVenda">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      Venda fiado
+    </button>
+    <button class="btn" id="btnNovoPagamento">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      Registrar pagamento
+    </button>
+    <button class="btn" id="btnNovoCliente">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5"/><path d="M18.5 5v6M15.5 8h6"/></svg>
+      Novo cliente
+    </button>
   </section>
 
   <section class="graficos" aria-label="Gráficos">
-    <div class="grafico"><h2>Recebido por mês</h2><div class="barras" id="graficoMeses"></div></div>
-    <div class="grafico"><h2>Situação dos clientes</h2>
-      <div class="rosca-area"><div class="rosca" id="rosca"><span id="roscaTotal"></span></div><ul class="legenda" id="legenda"></ul></div></div>
+    <article class="grafico-card">
+      <div class="grafico-cabecalho">
+        <div>
+          <h2>Recebido por mês</h2>
+          <p class="grafico-sub">Últimos 6 meses</p>
+        </div>
+        <span class="grafico-total" id="graficoMesesResumo"></span>
+      </div>
+      <div class="grafico-barras" id="graficoMeses" role="img" aria-label="Gráfico de barras do total recebido nos últimos 6 meses"></div>
+    </article>
+
+    <article class="grafico-card">
+      <div class="grafico-cabecalho">
+        <div>
+          <h2>Status dos clientes</h2>
+          <p class="grafico-sub">Vencido, em dia e quitado</p>
+        </div>
+      </div>
+      <div class="grafico-rosca-wrap">
+        <div class="grafico-rosca" id="graficoStatus" role="img" aria-label="Gráfico de rosca com a proporção de clientes por status"></div>
+        <ul class="legenda-status" id="legendaStatus"></ul>
+      </div>
+    </article>
   </section>
 
-  <h2>Clientes</h2>
-  <section class="busca">
-    <input type="search" id="busca" placeholder="Buscar cliente pelo nome..." aria-label="Buscar cliente">
+  <section class="busca" aria-label="Buscar e filtrar clientes">
+    <label class="busca-campo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="busca" placeholder="Buscar cliente pelo nome..." aria-label="Buscar cliente" autocomplete="off">
+    </label>
     <select id="filtroStatus" aria-label="Filtrar por status">
-      <option value="todos">Todos</option>
+      <option value="todos">Todos os status</option>
       <option value="vencido">Vencidos</option>
       <option value="em-dia">Em dia</option>
       <option value="quitado">Quitados</option>
@@ -59,21 +123,28 @@
   </section>
 
   <section aria-label="Clientes">
+    <div class="secao-cabecalho">
+      <h2>Clientes</h2>
+      <span class="secao-contagem" id="qtdClientesLista"></span>
+    </div>
     <ul class="lista" id="listaClientes"></ul>
-    <p class="vazio" id="listaVazia" hidden>Nenhum cliente encontrado.</p>
+    <p class="vazio" id="listaVazia" hidden>Nenhum cliente encontrado. Tente outra busca ou cadastre um novo cliente.</p>
   </section>
 
   <section aria-label="Movimentações recentes">
-    <h2>Movimentações recentes</h2>
+    <div class="secao-cabecalho">
+      <h2>Movimentações recentes</h2>
+    </div>
     <ul class="lista movimentacoes" id="listaMovimentacoes"></ul>
   </section>
 
   <footer class="rodape">
-    <p>Dados salvos apenas neste navegador (localStorage). <button class="link" id="btnRestaurar">Restaurar dados de demonstração</button></p>
+    <p>Dados salvos apenas neste navegador (localStorage). Os dados iniciais são fictícios, de demonstração.<br>
+    <button class="link" id="btnRestaurar">Restaurar dados de demonstração</button></p>
   </footer>
 </main>
 
-<dialog id="modal">
+<dialog id="modal" aria-labelledby="modalTitulo">
   <form method="dialog" id="formModal">
     <h3 id="modalTitulo"></h3>
     <div id="modalCampos"></div>

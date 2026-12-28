@@ -3,134 +3,440 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fiado Controlado — Organização de fiado, WhatsApp e planilhas para pequenos comércios</title>
-<meta name="description" content="Organizo o fiado, o WhatsApp Business e o controle do seu comércio. Serviço online para todo o Brasil, preço de começo R$ 350.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<title>Fiado Controlado — Seu fiado, finalmente sob controle</title>
+<meta name="description" content="Organizo o fiado, o WhatsApp Business e o controle do seu pequeno comércio. Online para todo o Brasil, entrega em 3 a 4 dias, preço de começo R$ 350.">
+<meta name="theme-color" content="#04120b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fiado Controlado — Seu fiado, finalmente sob controle">
+<meta property="og:description" content="Fiado, WhatsApp Business e planilha de controle organizados para o seu comércio. Online para todo o Brasil. Preço de começo: R$ 350.">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a2e1c'/%3E%3Cpath d='M18 34l9 9 19-21' fill='none' stroke='%23b6f09c' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="topo">
-  <div class="container topo-inner">
-    <div class="logo">📒 Fiado <strong>Controlado</strong></div>
-    <a class="btn btn-claro" href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">Instagram</a>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="aurora" aria-hidden="true">
+  <span class="aurora__blob aurora__blob--1"></span>
+  <span class="aurora__blob aurora__blob--2"></span>
+  <span class="aurora__blob aurora__blob--3"></span>
+</div>
+
+<header class="topo" id="topo">
+  <div class="container topo__inner">
+    <a class="logo" href="#inicio" aria-label="Fiado Controlado — início">
+      <span class="logo__marca" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M4.5 12.8 9.6 18 19.5 6.2" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="logo__texto">Fiado<strong>Controlado</strong></span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#antes-depois">Antes e depois</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#preco">Preço</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn--lima btn--pequeno" href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">
+      Comentar QUERO
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
   </div>
 </header>
 
-<main>
-  <div class="faixa"><section class="hero container">
-    <div>
-    <h1>Seu fiado fora do caderninho. Seu comércio organizado.</h1>
-    <p class="hero-sub">Organizo o fiado, o WhatsApp e o controle da sua loja pra você enxergar
-      quem deve, quanto tem pra receber e parar de perder tempo respondendo a mesma coisa.</p>
-    <div class="hero-acoes">
-      <a class="btn primario grande" href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">Comentar QUERO no Instagram</a>
-      <a class="btn grande" href="#preco">Ver preço</a>
+<main id="conteudo">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero__grade" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__texto">
+        <p class="selo reveal">
+          <span class="selo__ponto" aria-hidden="true"></span>
+          Preço de começo · Online para todo o Brasil
+        </p>
+        <h1 class="reveal" data-atraso="1">Seu fiado,<br>finalmente<br><span class="gradiente">sob controle.</span></h1>
+        <p class="hero__sub reveal" data-atraso="2">
+          Eu organizo o fiado, o WhatsApp Business e o controle da sua loja para você
+          enxergar, em segundos, <strong>quem deve, quanto tem para receber</strong> e
+          parar de perder venda respondendo a mesma pergunta o dia todo.
+        </p>
+        <div class="hero__acoes reveal" data-atraso="3">
+          <a class="btn btn--lima btn--grande" href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">
+            Comentar QUERO no Instagram
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--fantasma btn--grande" href="#preco">Ver o preço</a>
+        </div>
+        <ul class="hero__provas reveal" data-atraso="4">
+          <li><strong>3–4 dias</strong><span>para entregar</span></li>
+          <li><strong>Metade / metade</strong><span>entrada e entrega</span></li>
+          <li><strong>Ensino a usar</strong><span>com calma, no celular</span></li>
+        </ul>
+      </div>
+
+      <!-- Mockup do app, feito só com CSS -->
+      <div class="hero__visual reveal" data-atraso="2">
+        <div class="celular" id="celular" role="img" aria-label="Exemplo ilustrativo do painel de controle de fiado no celular, com total a receber, gráfico da semana e lista de clientes">
+          <div class="celular__tela">
+            <div class="app__topo">
+              <div>
+                <p class="app__ola">Painel da loja</p>
+                <p class="app__titulo">Fiado Controlado</p>
+              </div>
+              <span class="app__avatar" aria-hidden="true">FC</span>
+            </div>
+
+            <div class="app__resumo">
+              <p class="app__rotulo">Total a receber <span class="exemplo">exemplo</span></p>
+              <p class="app__valor">R$ <span data-contador="2847">0</span><span class="app__centavos">,50</span></p>
+              <p class="app__delta"><span aria-hidden="true">▲</span> R$ 640 recebidos esta semana</p>
+              <div class="grafico" aria-hidden="true">
+                <span style="--h:38%"></span><span style="--h:55%"></span><span style="--h:44%"></span>
+                <span style="--h:72%"></span><span style="--h:60%"></span><span class="grafico__destaque" style="--h:96%"></span>
+                <span style="--h:80%"></span>
+              </div>
+              <div class="grafico__dias" aria-hidden="true"><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span><span>D</span></div>
+            </div>
+
+            <ul class="app__clientes">
+              <li>
+                <span class="cliente__inicial cliente__inicial--a" aria-hidden="true">M</span>
+                <span class="cliente__info"><strong>Maria — mercadinho</strong><small>Vence hoje</small></span>
+                <span class="cliente__lado"><strong>R$ 180</strong><span class="pilula pilula--hoje">vence hoje</span></span>
+              </li>
+              <li>
+                <span class="cliente__inicial cliente__inicial--b" aria-hidden="true">J</span>
+                <span class="cliente__info"><strong>João — oficina</strong><small>Pagou metade</small></span>
+                <span class="cliente__lado"><strong>R$ 95</strong><span class="pilula pilula--ok">em dia</span></span>
+              </li>
+              <li>
+                <span class="cliente__inicial cliente__inicial--c" aria-hidden="true">A</span>
+                <span class="cliente__info"><strong>Ana — salão</strong><small>3 dias de atraso</small></span>
+                <span class="cliente__lado"><strong>R$ 240</strong><span class="pilula pilula--atraso">atrasado</span></span>
+              </li>
+            </ul>
+
+            <div class="app__acao" aria-hidden="true">
+              <span class="app__botao">+ Registrar pagamento</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flutuante flutuante--pagamento" aria-hidden="true">
+          <span class="flutuante__icone flutuante__icone--ok">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M4.5 12.8 9.6 18 19.5 6.2" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span><strong>Pagamento recebido</strong><small>+ R$ 150,00 · exemplo</small></span>
+        </div>
+        <div class="flutuante flutuante--catalogo" aria-hidden="true">
+          <span class="flutuante__icone flutuante__icone--zap">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+          </span>
+          <span><strong>Catálogo no WhatsApp</strong><small>preço e foto, sem repetir resposta</small></span>
+        </div>
+      </div>
     </div>
-    <p class="hero-nota">Atendimento online para todo o Brasil 🇧🇷</p>
-    </div>
-    <div class="fone" role="img" aria-label="Prévia do app com dados de exemplo: R$ 245,90 a receber">
-      <b>Fiado Controlado</b>
-      <div class="total">Total a receber<b>R$ 245,90</b></div>
-      <ul>
-        <li><span>Dona Maria<br><span class="atraso">Vencido</span></span><b>R$ 128,50</b></li>
-        <li><span>Seu Carlos<br>Em dia</span><b>R$ 80,00</b></li>
-        <li><span>Juliana<br>Em dia</span><b>R$ 37,40</b></li>
-      </ul>
-      <small>Dados de exemplo</small>
-    </div>
-  </section></div>
 
-
-
-  <section class="container secao" id="problema">
-    <h2>Você se reconhece aqui?</h2>
-    <div class="grade">
-      <article class="cartao"><span class="icone">📓</span><h3>Caderninho bagunçado</h3>
-        <p>Fiado anotado em papel, sem saber direito quem já pagou e quem tá devendo.</p></article>
-      <article class="cartao"><span class="icone">💬</span><h3>WhatsApp sem catálogo</h3>
-        <p>Cliente pedindo preço um por um, e você digitando a mesma resposta o dia todo.</p></article>
-      <article class="cartao"><span class="icone">🧮</span><h3>Sem controle do mês</h3>
-        <p>No fim do mês você não sabe quanto vendeu, quanto recebeu e quanto ficou na rua.</p></article>
-    </div>
-  </section>
-
-  <section class="container secao" id="antes-depois">
-    <h2>Do caderno rabiscado ao controle claro</h2>
-    <div class="comparar">
-      <div class="caderno"><h3>Antes</h3>
-        <p>maria 86,50 + 42 ??</p><p><s>carlos 130</s> pagou 50 (acho)</p><p>ana - ver quanto falta</p><p>moço da esquina 27</p></div>
-      <div class="organizado"><h3>Depois</h3><ul>
-        <li><span>Dona Maria, <span class="atraso">vencido</span></span><b>R$ 128,50</b></li>
-        <li><span>Seu Carlos, em dia</span><b>R$ 80,00</b></li>
-        <li><span>Ana Paula, <span class="atraso">vencido</span></span><b>R$ 27,90</b></li>
-      </ul><p class="selo" style="margin:16px 0 0">Valores de exemplo</p></div>
-    </div>
-  </section>
-
-  <section class="container secao" id="servicos">
-    <h2>O que eu organizo pra você</h2>
-    <div class="grade">
-      <article class="cartao"><span class="icone">📒</span><h3>Controle de fiado</h3>
-        <p>Clientes, saldos, vencimentos e quem tá atrasado, numa planilha simples ou num app fácil de usar.</p></article>
-      <article class="cartao"><span class="icone">🛍️</span><h3>WhatsApp Business</h3>
-        <p>Catálogo com foto e preço, respostas rápidas, mensagens de saudação e etiquetas pra organizar os pedidos.</p></article>
-      <article class="cartao"><span class="icone">📊</span><h3>Planilha de controle</h3>
-        <p>Vendas, pagamentos e relatório do mês, sem complicação e sem precisar saber de computador.</p></article>
-      <article class="cartao"><span class="icone">📱</span><h3>Apps simples pra sua loja</h3>
-        <p>Controle da loja, catálogo online, agendamento e painel do dono, conforme a sua necessidade.</p></article>
-    </div>
-  </section>
-
-  <section class="container secao" id="como-funciona">
-    <h2>Como funciona</h2>
-    <ol class="passos">
-      <li><strong>Você chama</strong> no Instagram e me conta como funciona sua loja hoje.</li>
-      <li><strong>Eu monto</strong> a organização sob medida, em 3 a 4 dias, tudo online.</li>
-      <li><strong>Você recebe e aprende</strong> — ensino a usar, com calma, até ficar fácil.</li>
-    </ol>
-  </section>
-
-  <section class="container secao" id="depoimentos">
-    <h2>Como um comerciante poderia contar</h2>
-    <p class="selo">Depoimentos fictícios, só para exemplo</p>
-    <div class="grade">
-      <blockquote class="cartao depoimento">“Agora eu abro o celular e sei quem tá devendo.”<footer>Mercadinho (exemplo)</footer></blockquote>
-      <blockquote class="cartao depoimento">“Parei de digitar preço o dia inteiro. Mando o catálogo.”<footer>Loja de bairro (exemplo)</footer></blockquote>
-      <blockquote class="cartao depoimento">“No fim do mês a conta já tá pronta.”<footer>Lanchonete (exemplo)</footer></blockquote>
-    </div>
-  </section>
-
-  <section class="container secao" id="preco">
-    <div class="preco-cartao">
-      <div><h2>Preço de começo</h2>
-      <p class="preco">R$ 350</p></div>
-      <div>
-      <p>Metade de entrada, metade na entrega.<br>Entrega em 3 a 4 dias, com ensino de uso incluído.</p>
-      <p class="preco-nota">Sou estudante e tô juntando um dinheiro pro meu TCC, por isso tô
-        oferecendo com preço de começo. Obrigado pela confiança 🙏</p>
-      <a class="btn primario grande" href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">Quero organizar minha loja</a>
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa__trilho">
+        <span>Controle de fiado</span><i>✦</i><span>WhatsApp Business</span><i>✦</i>
+        <span>Catálogo com preço</span><i>✦</i><span>Planilha de controle</span><i>✦</i>
+        <span>Respostas rápidas</span><i>✦</i><span>Apps simples pra loja</span><i>✦</i>
+        <span>Controle de fiado</span><i>✦</i><span>WhatsApp Business</span><i>✦</i>
+        <span>Catálogo com preço</span><i>✦</i><span>Planilha de controle</span><i>✦</i>
+        <span>Respostas rápidas</span><i>✦</i><span>Apps simples pra loja</span><i>✦</i>
       </div>
     </div>
   </section>
 
-  <section class="container secao faq" id="duvidas">
-    <h2>Dúvidas frequentes</h2>
-    <details><summary>Preciso saber de computador?</summary>
-      <p>Não. Eu monto tudo e ensino a usar do jeito mais simples, no celular mesmo.</p></details>
-    <details><summary>Você atende minha cidade?</summary>
-      <p>Sim, o serviço é online para todo o Brasil. A gente conversa pelo WhatsApp e Instagram.</p></details>
-    <details><summary>E se eu já tiver um sistema?</summary>
-      <p>Sem problema. O que eu faço complementa: organiza o WhatsApp e os relatórios a partir do que você já tem.</p></details>
-    <details><summary>Como pago?</summary>
-      <p>Metade de entrada no Pix pra começar e metade na entrega, quando estiver tudo funcionando.</p></details>
+  <!-- ============ PROBLEMA ============ -->
+  <section class="secao container" id="problema">
+    <p class="rotulo reveal">O problema</p>
+    <h2 class="reveal">O caderno guarda tudo.<br><span class="apagado">Menos a resposta que você precisa.</span></h2>
+    <p class="secao__sub reveal">
+      Fiado é confiança — e confiança não pode depender de uma página amassada.
+      Se alguma destas cenas é a sua rotina, a organização resolve.
+    </p>
+
+    <div class="grade grade--3">
+      <article class="cartao reveal">
+        <span class="cartao__icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M6 3h13a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6M6 3v18M6 3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2M10 8h6M10 12h4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h3>“Será que ele já pagou?”</h3>
+        <p>Fiado anotado no papel, rasura sobre rasura, e ninguém sabe ao certo quem pagou, quem deve e desde quando.</p>
+      </article>
+      <article class="cartao reveal" data-atraso="1">
+        <span class="cartao__icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.5 10.5h7M8.5 13.5h4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </span>
+        <h3>O mesmo preço, 30 vezes por dia</h3>
+        <p>Sem catálogo e sem respostas rápidas, cada cliente pergunta uma coisa — e você digita a mesma resposta o dia inteiro.</p>
+      </article>
+      <article class="cartao reveal" data-atraso="2">
+        <span class="cartao__icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </span>
+        <h3>Fim do mês no escuro</h3>
+        <p>Quanto vendeu, quanto entrou e quanto ficou “na rua”? Sem controle, o mês fecha no achismo — e o prejuízo, no silêncio.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ANTES / DEPOIS ============ -->
+  <section class="secao container" id="antes-depois">
+    <p class="rotulo reveal">Antes e depois</p>
+    <h2 class="reveal">Do caderno bagunçado<br>ao controle <span class="gradiente">em segundos.</span></h2>
+
+    <div class="comparativo reveal">
+      <article class="comparativo__lado comparativo__lado--antes">
+        <header>
+          <span class="pilula pilula--antes">Antes</span>
+          <h3>O caderninho</h3>
+        </header>
+        <div class="caderno" aria-hidden="true">
+          <p class="caderno__linha caderno__linha--torta">Maria — 80 <s>50?</s> pagou??</p>
+          <p class="caderno__linha">João — oficina — 120</p>
+          <p class="caderno__linha caderno__linha--torta2"><s>Ana 240</s> não, era 210…</p>
+          <p class="caderno__linha caderno__linha--apagada">quem era o “Zé do gás”?</p>
+          <p class="caderno__linha caderno__linha--torta">total do mês: ???</p>
+          <span class="caderno__cafe"></span>
+        </div>
+        <ul class="comparativo__lista comparativo__lista--antes">
+          <li>Rasura, dúvida e cobrança constrangedora</li>
+          <li>Saldo de cada cliente só na memória</li>
+          <li>Se o caderno some, some o dinheiro junto</li>
+        </ul>
+      </article>
+
+      <span class="comparativo__vs" aria-hidden="true">→</span>
+
+      <article class="comparativo__lado comparativo__lado--depois">
+        <header>
+          <span class="pilula pilula--depois">Depois</span>
+          <h3>Controle organizado</h3>
+        </header>
+        <div class="painel-mini" aria-hidden="true">
+          <div class="painel-mini__topo">
+            <span>A receber</span><strong>R$ 2.847,50</strong>
+          </div>
+          <div class="painel-mini__linha"><span>Maria</span><span class="pilula pilula--hoje">vence hoje</span><strong>R$ 180</strong></div>
+          <div class="painel-mini__linha"><span>João</span><span class="pilula pilula--ok">em dia</span><strong>R$ 95</strong></div>
+          <div class="painel-mini__linha"><span>Ana</span><span class="pilula pilula--atraso">atrasado</span><strong>R$ 240</strong></div>
+          <p class="painel-mini__nota">valores de exemplo</p>
+        </div>
+        <ul class="comparativo__lista">
+          <li>Quem deve, quanto e desde quando — na tela</li>
+          <li>Lembrete educado no WhatsApp, sem climão</li>
+          <li>Relatório do mês pronto, sem conta de cabeça</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SERVIÇOS ============ -->
+  <section class="secao container" id="servicos">
+    <p class="rotulo reveal">Serviços</p>
+    <h2 class="reveal">O que eu organizo<br>para a sua loja.</h2>
+    <p class="secao__sub reveal">Um pacote só, montado sob medida para o seu comércio — sem sistema caro, sem mensalidade de programa, sem complicação.</p>
+
+    <div class="grade grade--2">
+      <article class="servico reveal">
+        <div class="servico__topo">
+          <span class="servico__numero">01</span>
+          <span class="cartao__icone" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.9"/><path d="M3 10h18M7 15h4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+          </span>
+        </div>
+        <h3>Controle de fiado</h3>
+        <p>Seus clientes, saldos e vencimentos organizados — quem está em dia, quem vence hoje e quem atrasou, sem folhear página nenhuma.</p>
+        <ul class="checks">
+          <li>Saldo de cada cliente sempre atualizado</li>
+          <li>Lista de atrasados para cobrar sem constrangimento</li>
+          <li>Histórico de compras e pagamentos</li>
+        </ul>
+      </article>
+
+      <article class="servico reveal" data-atraso="1">
+        <div class="servico__topo">
+          <span class="servico__numero">02</span>
+          <span class="cartao__icone" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M12 8v3l2 2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+        <h3>WhatsApp Business organizado</h3>
+        <p>Seu WhatsApp vira vitrine e balcão ao mesmo tempo: o cliente vê o preço sozinho e você responde em dois toques.</p>
+        <ul class="checks">
+          <li>Catálogo com foto, descrição e preço</li>
+          <li>Respostas rápidas para as perguntas de sempre</li>
+          <li>Saudação automática e etiquetas por pedido</li>
+        </ul>
+      </article>
+
+      <article class="servico reveal">
+        <div class="servico__topo">
+          <span class="servico__numero">03</span>
+          <span class="cartao__icone" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.9"/><path d="M3 9.5h18M9 9.5V20M15 9.5V20" stroke="currentColor" stroke-width="1.9"/></svg>
+          </span>
+        </div>
+        <h3>Planilha de controle</h3>
+        <p>Vendas, pagamentos e o fechamento do mês numa planilha simples, feita para quem não quer — nem precisa — virar especialista em computador.</p>
+        <ul class="checks">
+          <li>Quanto vendeu, quanto recebeu, quanto falta</li>
+          <li>Relatório do mês em uma tela só</li>
+          <li>Funciona no celular e no computador</li>
+        </ul>
+      </article>
+
+      <article class="servico reveal" data-atraso="1">
+        <div class="servico__topo">
+          <span class="servico__numero">04</span>
+          <span class="cartao__icone" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><rect x="7" y="2.5" width="10" height="19" rx="2.5" stroke="currentColor" stroke-width="1.9"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+          </span>
+        </div>
+        <h3>Apps simples pra sua loja</h3>
+        <p>Precisa de algo a mais? Monto um app simples sob medida: controle da loja, catálogo online, agendamento ou um painel só seu.</p>
+        <ul class="checks">
+          <li>Feito para a rotina real do seu comércio</li>
+          <li>Sem mensalidade de sistema pronto</li>
+          <li>Você aprende a usar comigo, passo a passo</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ COMO FUNCIONA ============ -->
+  <section class="secao container" id="como-funciona">
+    <p class="rotulo reveal">Como funciona</p>
+    <h2 class="reveal">Três passos.<br><span class="apagado">Sem você sair da loja.</span></h2>
+
+    <ol class="passos">
+      <li class="passo reveal">
+        <span class="passo__numero" aria-hidden="true">1</span>
+        <h3>Você chama</h3>
+        <p>Comenta <strong>QUERO</strong> ou manda uma DM no Instagram
+          <a href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">@fiadocontrolado</a>
+          e me conta como sua loja funciona hoje — do seu jeito, sem formulário chato.</p>
+      </li>
+      <li class="passo reveal" data-atraso="1">
+        <span class="passo__numero" aria-hidden="true">2</span>
+        <h3>Eu monto</h3>
+        <p>Organizo tudo sob medida em <strong>3 a 4 dias</strong>, 100% online, para qualquer cidade do Brasil. Você acompanha e aprova no caminho.</p>
+      </li>
+      <li class="passo reveal" data-atraso="2">
+        <span class="passo__numero" aria-hidden="true">3</span>
+        <h3>Você usa — e aprende</h3>
+        <p>Entrego funcionando e <strong>ensino a usar com calma</strong>, no seu celular, até ficar fácil. A segunda metade você só paga na entrega.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ PREÇO ============ -->
+  <section class="secao container" id="preco">
+    <div class="preco reveal">
+      <div class="preco__brilho" aria-hidden="true"></div>
+      <div class="preco__texto">
+        <p class="rotulo rotulo--lima">Preço de começo</p>
+        <h2>Organização completa<br>por um preço de <span class="gradiente">começo de verdade.</span></h2>
+        <p class="preco__historia">
+          Sendo bem honesto: sou estudante e estou juntando um dinheiro para o meu TCC.
+          Por isso estou começando com esse valor — capricho de quem quer o primeiro
+          cliente virar indicação. Quando a agenda encher, o preço sobe.
+        </p>
+        <ul class="checks checks--preco">
+          <li>Controle de fiado + WhatsApp Business + planilha</li>
+          <li>Entrega em 3 a 4 dias, online para todo o Brasil</li>
+          <li>Ensino de uso incluído, sem pressa</li>
+          <li>Sem mensalidade escondida</li>
+        </ul>
+      </div>
+
+      <div class="preco__cartao">
+        <span class="preco__selo">preço de começo</span>
+        <p class="preco__de">pacote completo</p>
+        <p class="preco__valor"><span class="preco__moeda">R$</span><span data-contador="350">0</span></p>
+        <div class="preco__divisao">
+          <div><strong>R$ 175</strong><span>na entrada, para começar</span></div>
+          <span class="preco__mais" aria-hidden="true">+</span>
+          <div><strong>R$ 175</strong><span>na entrega, tudo funcionando</span></div>
+        </div>
+        <a class="btn btn--lima btn--grande btn--bloco" href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">
+          Comentar QUERO no Instagram
+        </a>
+        <p class="preco__nota">Ou chama na DM: <a href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">@fiadocontrolado</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="secao container faq" id="duvidas">
+    <p class="rotulo reveal">Dúvidas frequentes</p>
+    <h2 class="reveal">Perguntas de quem<br>também tinha <span class="apagado">um caderninho.</span></h2>
+
+    <div class="faq__lista reveal">
+      <details class="faq__item">
+        <summary>Preciso saber mexer em computador?<span class="faq__icone" aria-hidden="true"></span></summary>
+        <div class="faq__corpo"><p>Não. Eu monto tudo e ensino a usar do jeito mais simples, no celular mesmo. Se você usa WhatsApp, você usa o controle.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>Você atende a minha cidade?<span class="faq__icone" aria-hidden="true"></span></summary>
+        <div class="faq__corpo"><p>Sim — o serviço é 100% online para todo o Brasil. A gente conversa pelo Instagram e WhatsApp, e a entrega é feita à distância, com você acompanhando.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>Quanto tempo demora?<span class="faq__icone" aria-hidden="true"></span></summary>
+        <div class="faq__corpo"><p>De 3 a 4 dias depois da entrada, dependendo do tamanho da sua lista de clientes e do catálogo. Se algo atrasar, eu aviso antes — sem sumir.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>E se eu já tiver um sistema ou planilha?<span class="faq__icone" aria-hidden="true"></span></summary>
+        <div class="faq__corpo"><p>Sem problema. O que eu faço complementa o que você já tem: organizo o WhatsApp, os relatórios e o fiado a partir da sua estrutura atual, sem jogar nada fora.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>Como funciona o pagamento?<span class="faq__icone" aria-hidden="true"></span></summary>
+        <div class="faq__corpo"><p>Metade de entrada no Pix para eu começar (R$ 175) e a outra metade só na entrega (R$ 175), quando estiver tudo funcionando e você já souber usar.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>Tem mensalidade depois?<span class="faq__icone" aria-hidden="true"></span></summary>
+        <div class="faq__corpo"><p>Não. O valor é único pelo serviço de organização e ensino. Se um dia quiser um ajuste ou algo novo, a gente combina antes, sem surpresa.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section class="cta-final container">
+    <div class="cta-final__cartao reveal">
+      <p class="rotulo rotulo--lima">Vamos organizar?</p>
+      <h2>Seu próximo cliente<br>não precisa virar <span class="gradiente">uma rasura.</span></h2>
+      <p>Comenta <strong>QUERO</strong> em qualquer post ou chama na DM. Eu respondo, entendo sua loja e te mostro como ficaria — sem compromisso.</p>
+      <a class="btn btn--lima btn--grande" href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">
+        Ir para o @fiadocontrolado
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
   </section>
 </main>
 
 <footer class="rodape">
-  <div class="container">
-    <p>📒 Fiado Controlado — organização para pequenos comércios, online para todo o Brasil.</p>
-    <p><a href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">@fiadocontrolado no Instagram</a></p>
-    <p class="rodape-ano">© <span id="ano"></span> Fiado Controlado</p>
+  <div class="container rodape__inner">
+    <a class="logo" href="#inicio" aria-label="Fiado Controlado — voltar ao início">
+      <span class="logo__marca" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M4.5 12.8 9.6 18 19.5 6.2" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="logo__texto">Fiado<strong>Controlado</strong></span>
+    </a>
+    <p>Organização de fiado, WhatsApp e controle para pequenos comércios — online para todo o Brasil.</p>
+    <nav class="rodape__nav" aria-label="Links do rodapé">
+      <a href="#servicos">Serviços</a>
+      <a href="#preco">Preço</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">@fiadocontrolado</a>
+    </nav>
+    <p class="rodape__ano">© <span id="ano">2026</span> Fiado Controlado · Feito com capricho, preço de começo.</p>
   </div>
 </footer>
 
