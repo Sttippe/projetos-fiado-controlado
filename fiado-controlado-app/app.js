@@ -6,16 +6,16 @@
 
 const CHAVE_STORAGE = "fiado-controlado-v1";
 
+// Data local no formato AAAA-MM-DD (toISOString usa UTC e vira o dia à noite no Brasil)
+function isoLocal(d = new Date()) {
+  return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+}
 function diasAtras(n) {
   const d = new Date();
   d.setDate(d.getDate() - n);
-  return d.toISOString().slice(0, 10);
+  return isoLocal(d);
 }
-function diasAFrente(n) {
-  const d = new Date();
-  d.setDate(d.getDate() + n);
-  return d.toISOString().slice(0, 10);
-}
+const diasAFrente = (n) => diasAtras(-n);
 
 function dadosDemo() {
   return {
@@ -36,9 +36,15 @@ function dadosDemo() {
       { id: 7, clienteId: 4, tipo: "pagamento", valor: 210.0, descricao: "Quitou (Pix)", data: diasAtras(1) },
       { id: 8, clienteId: 5, tipo: "venda", valor: 38.75, descricao: "Leite, pão e ovos", data: diasAtras(1) },
       { id: 9, clienteId: 2, tipo: "pagamento", valor: 50.0, descricao: "Pagamento parcial", data: diasAtras(0) },
+      // Meses anteriores (demonstração): venda e pagamento iguais, saldo não muda
+      ...[180, 260, 210, 340, 295].flatMap((valor, i) => ["venda", "pagamento"].map((tipo, j) => ({
+        id: 10 + i * 2 + j, clienteId: (i % 5) + 1, tipo, valor,
+        descricao: tipo === "venda" ? "Compra (exemplo)" : "Pagamento (exemplo)",
+        data: diasAtras((5 - i) * 30 + 5),
+      }))),
     ],
     proximoClienteId: 6,
-    proximaMovId: 10,
+    proximaMovId: 20,
   };
 }
 
@@ -68,13 +74,13 @@ function saldoCliente(clienteId) {
 function statusCliente(cliente) {
   const saldo = saldoCliente(cliente.id);
   if (saldo <= 0.005) return "quitado";
-  const hoje = new Date().toISOString().slice(0, 10);
+  const hoje = isoLocal();
   return cliente.vencimento < hoje ? "vencido" : "em-dia";
 }
 
 function renderizar() {
   const hoje = new Date();
-  const mesAtual = hoje.toISOString().slice(0, 7);
+  const mesAtual = isoLocal(hoje).slice(0, 7);
 
   let totalReceber = 0, totalVencidos = 0, qtdVencidos = 0, comSaldo = 0;
   for (const cliente of estado.clientes) {
@@ -101,6 +107,8 @@ function renderizar() {
   document.getElementById("qtdPagamentosMes").textContent =
     pagamentosMes.length === 1 ? "1 pagamento no mês" : `${pagamentosMes.length} pagamentos no mês`;
 
+  desenharGraficos(hoje);
+
   const termo = document.getElementById("busca").value.trim().toLowerCase();
   const filtro = document.getElementById("filtroStatus").value;
   const clientes = estado.clientes
@@ -118,9 +126,10 @@ function renderizar() {
     const li = document.createElement("li");
     li.className = "cliente";
     li.innerHTML = `
+      <div class="avatar" aria-hidden="true"></div>
       <div>
         <div class="cliente-nome"></div>
-        <div class="cliente-detalhe">${c.telefone ? c.telefone + " · " : ""}Vence em ${fmtData(c.vencimento)}</div>
+        <div class="cliente-detalhe"></div>
       </div>
       <div class="cliente-saldo">
         <strong>${fmtBRL.format(Math.max(c.saldo, 0))}</strong>
@@ -131,6 +140,10 @@ function renderizar() {
         <button class="btn-mini" data-acao="pagamento" data-id="${c.id}">Receber</button>
       </div>`;
     li.querySelector(".cliente-nome").textContent = c.nome;
+    li.querySelector(".cliente-detalhe").textContent =
+      (c.telefone ? c.telefone + " · " : "") + "Vence em " + fmtData(c.vencimento);
+    li.querySelector(".avatar").textContent = c.nome.replace(/\(.*\)/, "").trim()
+      .split(/\s+/).slice(0, 2).map((p) => p[0]).join("").toUpperCase();
     lista.appendChild(li);
   }
 
@@ -150,6 +163,35 @@ function renderizar() {
     li.append(esquerda, direita);
     listaMov.appendChild(li);
   }
+}
+
+function desenharGraficos(hoje) {
+  const meses = [5, 4, 3, 2, 1, 0].map((n) => {
+    const d = new Date(hoje.getFullYear(), hoje.getMonth() - n, 1);
+    const chave = isoLocal(d).slice(0, 7);
+    const total = estado.movimentacoes
+      .filter((m) => m.tipo === "pagamento" && m.data.startsWith(chave))
+      .reduce((s, m) => s + m.valor, 0);
+    return { nome: d.toLocaleDateString("pt-BR", { month: "short" }).replace(".", ""), total };
+  });
+  const maior = Math.max(...meses.map((m) => m.total), 1);
+  document.getElementById("graficoMeses").innerHTML = meses.map((m) =>
+    `<div class="barra" title="${fmtBRL.format(m.total)}"><span>${Math.round(m.total)}</span><i style="height:${(m.total / maior) * 70}%"></i>${m.nome}</div>`
+  ).join("");
+
+  const total = estado.clientes.length;
+  let inicio = 0;
+  const fatias = [], legenda = [];
+  for (const [status, nome, cor] of [["vencido", "Vencidos", "#b42318"], ["em-dia", "Em dia", "#12704f"], ["quitado", "Quitados", "#f2b134"]]) {
+    const qtd = estado.clientes.filter((c) => statusCliente(c) === status).length;
+    const fim = inicio + (qtd / (total || 1)) * 100;
+    fatias.push(`${cor} ${inicio}% ${fim}%`);
+    legenda.push(`<li style="--cor:${cor}">${nome}: <b>${qtd}</b></li>`);
+    inicio = fim;
+  }
+  document.getElementById("rosca").style.background = total ? `conic-gradient(${fatias})` : "";
+  document.getElementById("roscaTotal").textContent = total;
+  document.getElementById("legenda").innerHTML = legenda.join("");
 }
 
 /* ---------- Modal genérico ---------- */
@@ -192,7 +234,7 @@ function campoMovimentacao(tipo, clienteId) {
     <div class="campo"><label for="f-desc">Descrição</label>
       <input id="f-desc" name="descricao" type="text" placeholder="${ehVenda ? "Ex.: compra do mês" : "Ex.: pagamento via Pix"}"></div>
     <div class="campo"><label for="f-data">Data</label>
-      <input id="f-data" name="data" type="date" required value="${new Date().toISOString().slice(0, 10)}"></div>
+      <input id="f-data" name="data" type="date" required value="${isoLocal()}"></div>
   `, (dados) => {
     const valor = parseFloat(dados.get("valor"));
     if (!(valor > 0)) { toast("Informe um valor maior que zero."); return false; }

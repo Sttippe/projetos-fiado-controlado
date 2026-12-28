@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fiado Controlado — Controle de fiado para pequenos comércios</title>
 <meta name="description" content="Aplicativo web simples para controlar o fiado do seu comércio: clientes, saldos, vencimentos e pagamentos.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -40,6 +41,13 @@
     <button class="btn" id="btnNovoCliente">Novo cliente</button>
   </section>
 
+  <section class="graficos" aria-label="Gráficos">
+    <div class="grafico"><h2>Recebido por mês</h2><div class="barras" id="graficoMeses"></div></div>
+    <div class="grafico"><h2>Situação dos clientes</h2>
+      <div class="rosca-area"><div class="rosca" id="rosca"><span id="roscaTotal"></span></div><ul class="legenda" id="legenda"></ul></div></div>
+  </section>
+
+  <h2>Clientes</h2>
   <section class="busca">
     <input type="search" id="busca" placeholder="Buscar cliente pelo nome..." aria-label="Buscar cliente">
     <select id="filtroStatus" aria-label="Filtrar por status">
@@ -51,7 +59,6 @@
   </section>
 
   <section aria-label="Clientes">
-    <h2>Clientes</h2>
     <ul class="lista" id="listaClientes"></ul>
     <p class="vazio" id="listaVazia" hidden>Nenhum cliente encontrado.</p>
   </section>

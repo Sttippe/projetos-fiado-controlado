@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fiado Controlado — Organização de fiado, WhatsApp e planilhas para pequenos comércios</title>
 <meta name="description" content="Organizo o fiado, o WhatsApp Business e o controle do seu comércio. Serviço online para todo o Brasil, preço de começo R$ 350.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,7 +17,8 @@
 </header>
 
 <main>
-  <section class="hero container">
+  <div class="faixa"><section class="hero container">
+    <div>
     <h1>Seu fiado fora do caderninho. Seu comércio organizado.</h1>
     <p class="hero-sub">Organizo o fiado, o WhatsApp e o controle da sua loja pra você enxergar
       quem deve, quanto tem pra receber e parar de perder tempo respondendo a mesma coisa.</p>
@@ -25,7 +27,20 @@
       <a class="btn grande" href="#preco">Ver preço</a>
     </div>
     <p class="hero-nota">Atendimento online para todo o Brasil 🇧🇷</p>
-  </section>
+    </div>
+    <div class="fone" role="img" aria-label="Prévia do app com dados de exemplo: R$ 245,90 a receber">
+      <b>Fiado Controlado</b>
+      <div class="total">Total a receber<b>R$ 245,90</b></div>
+      <ul>
+        <li><span>Dona Maria<br><span class="atraso">Vencido</span></span><b>R$ 128,50</b></li>
+        <li><span>Seu Carlos<br>Em dia</span><b>R$ 80,00</b></li>
+        <li><span>Juliana<br>Em dia</span><b>R$ 37,40</b></li>
+      </ul>
+      <small>Dados de exemplo</small>
+    </div>
+  </section></div>
+
+
 
   <section class="container secao" id="problema">
     <h2>Você se reconhece aqui?</h2>
@@ -36,6 +51,19 @@
         <p>Cliente pedindo preço um por um, e você digitando a mesma resposta o dia todo.</p></article>
       <article class="cartao"><span class="icone">🧮</span><h3>Sem controle do mês</h3>
         <p>No fim do mês você não sabe quanto vendeu, quanto recebeu e quanto ficou na rua.</p></article>
+    </div>
+  </section>
+
+  <section class="container secao" id="antes-depois">
+    <h2>Do caderno rabiscado ao controle claro</h2>
+    <div class="comparar">
+      <div class="caderno"><h3>Antes</h3>
+        <p>maria 86,50 + 42 ??</p><p><s>carlos 130</s> pagou 50 (acho)</p><p>ana - ver quanto falta</p><p>moço da esquina 27</p></div>
+      <div class="organizado"><h3>Depois</h3><ul>
+        <li><span>Dona Maria, <span class="atraso">vencido</span></span><b>R$ 128,50</b></li>
+        <li><span>Seu Carlos, em dia</span><b>R$ 80,00</b></li>
+        <li><span>Ana Paula, <span class="atraso">vencido</span></span><b>R$ 27,90</b></li>
+      </ul><p class="selo" style="margin:16px 0 0">Valores de exemplo</p></div>
     </div>
   </section>
 
@@ -62,14 +90,26 @@
     </ol>
   </section>
 
+  <section class="container secao" id="depoimentos">
+    <h2>Como um comerciante poderia contar</h2>
+    <p class="selo">Depoimentos fictícios, só para exemplo</p>
+    <div class="grade">
+      <blockquote class="cartao depoimento">“Agora eu abro o celular e sei quem tá devendo.”<footer>Mercadinho (exemplo)</footer></blockquote>
+      <blockquote class="cartao depoimento">“Parei de digitar preço o dia inteiro. Mando o catálogo.”<footer>Loja de bairro (exemplo)</footer></blockquote>
+      <blockquote class="cartao depoimento">“No fim do mês a conta já tá pronta.”<footer>Lanchonete (exemplo)</footer></blockquote>
+    </div>
+  </section>
+
   <section class="container secao" id="preco">
     <div class="preco-cartao">
-      <h2>Preço de começo</h2>
-      <p class="preco">R$ 350</p>
+      <div><h2>Preço de começo</h2>
+      <p class="preco">R$ 350</p></div>
+      <div>
       <p>Metade de entrada, metade na entrega.<br>Entrega em 3 a 4 dias, com ensino de uso incluído.</p>
       <p class="preco-nota">Sou estudante e tô juntando um dinheiro pro meu TCC, por isso tô
         oferecendo com preço de começo. Obrigado pela confiança 🙏</p>
       <a class="btn primario grande" href="https://www.instagram.com/fiadocontrolado/" target="_blank" rel="noopener">Quero organizar minha loja</a>
+      </div>
     </div>
   </section>
 
