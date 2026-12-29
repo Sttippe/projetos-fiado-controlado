@@ -1,17 +1,17 @@
 # Fiado Controlado
 
-OrganizaÃ§Ã£o de fiado para pequenos comÃ©rcios: quem deve, quanto deve, o que venceu e quanto jÃ¡ entrou â€” sem caderninho, direto do celular.
+Organização de fiado para pequenos comércios: quem deve, quanto deve, o que venceu e quanto já entrou — sem caderninho, direto do celular.
 
-Este repositÃ³rio reÃºne dois mÃ³dulos:
+Este repositório reúne dois módulos:
 
-| Pasta | O que Ã© | Para quem |
+| Pasta | O que é | Para quem |
 |-------|---------|-----------|
-| [`fiado-controlado-app`](fiado-controlado-app) | App web de controle de fiado (cliente, saldo, vencimento, pagamentos e grÃ¡ficos) | O lojista usa no dia a dia |
-| [`fiado-controlado-site`](fiado-controlado-site) | Site institucional do serviÃ§o (organizaÃ§Ã£o de fiado, WhatsApp Business, planilhas e apps simples) | Quem contrata a organizaÃ§Ã£o |
+| [`fiado-controlado-app`](fiado-controlado-app) | App web de controle de fiado (cliente, saldo, vencimento, pagamentos e gráficos) | O lojista usa no dia a dia |
+| [`fiado-controlado-site`](fiado-controlado-site) | Site institucional do serviço (organização de fiado, WhatsApp Business, planilhas e apps simples) | Quem contrata a organização |
 
-## ComeÃ§ando
+## Começando
 
-NÃ£o precisa instalar nada. Cada mÃ³dulo Ã© HTML/CSS/JS puro, sem frameworks e sem etapa de build.
+Não precisa instalar nada. Cada módulo é HTML/CSS/JS puro, sem frameworks e sem etapa de build.
 
 ### App de controle de fiado
 
@@ -22,7 +22,7 @@ python3 -m http.server 8000
 # depois acesse http://localhost:8000
 ```
 
-Os dados sÃ£o salvos apenas no seu navegador (`localStorage`), sem servidor e sem cadastro. Os dados iniciais sÃ£o fictÃ­cios (demonstraÃ§Ã£o de um mercadinho), com um selo "DemonstraÃ§Ã£o â€” dados fictÃ­cios" na tela.
+Os dados são salvos apenas no seu navegador (`localStorage`), sem servidor e sem cadastro. Os dados iniciais são fictícios (demonstração de um mercadinho), com um selo "Demonstração — dados fictícios" na tela.
 
 ### Site institucional
 
@@ -32,48 +32,49 @@ python3 -m http.server 8000
 # depois acesse http://localhost:8000
 ```
 
-Para publicar, basta hospedar os arquivos em qualquer serviÃ§o de site estÃ¡tico (GitHub Pages, Vercel, Netlify ou Cloudflare Pages).
+Para publicar, basta hospedar os arquivos em qualquer serviço de site estático (GitHub Pages, Vercel, Netlify ou Cloudflare Pages).
 
-## Estrutura do repositÃ³rio
+## Estrutura do repositório
 
 ```
 projetos-fiado-controlado/
-â”œâ”€â”€ README.md                 # este arquivo
-â”œâ”€â”€ fiado-controlado-app/     # app web de controle de fiado
-â”‚   â”œâ”€â”€ index.html            # painel, grÃ¡ficos, lista de clientes e modal
-â”‚   â”œâ”€â”€ app.js                # regras: saldos, status, grÃ¡ficos, formulÃ¡rios, demo
-â”‚   â”œâ”€â”€ style.css             # visual dark premium verde/lima, responsivo
-â”‚   â””â”€â”€ README.md             # documentaÃ§Ã£o detalhada do app
-â””â”€â”€ fiado-controlado-site/    # site institucional
-    â”œâ”€â”€ index.html            # pÃ¡gina institucional completa
-    â”œâ”€â”€ script.js             # animaÃ§Ãµes, contadores, FAQ e microinteraÃ§Ãµes
-    â”œâ”€â”€ style.css             # visual dark premium, responsivo
-    â””â”€â”€ README.md             # documentaÃ§Ã£o detalhada do site
+├── README.md                 # este arquivo
+├── fiado-controlado-app/     # app web de controle de fiado
+│   ├── index.html            # painel, gráficos, lista de clientes e modal
+│   ├── app.js                # regras: saldos, status, gráficos, formulários, demo
+│   ├── style.css             # visual dark premium verde/lima, responsivo
+│   └── README.md             # documentação detalhada do app
+└── fiado-controlado-site/    # site institucional
+    ├── index.html            # página institucional completa
+    ├── script.js             # animações, contadores, FAQ e microinterações
+    ├── style.css             # visual dark premium, responsivo
+    └── README.md             # documentação detalhada do site
 ```
 
-## O que cada mÃ³dulo faz
+## O que cada módulo faz
 
 **App**
-- Painel de resumo: total a receber, vencidos e recebido no mÃªs
-- GrÃ¡fico de recebido por mÃªs (barras em CSS) e status dos clientes (rosca em SVG)
+- Painel de resumo: total a receber, vencidos e recebido no mês
+- Gráfico de recebido por mês (barras em CSS) e status dos clientes (rosca em SVG)
 - Lista de clientes com avatar, saldo, vencimento relativo ("vence em 4 dias") e barra de progresso do pagamento
 - Busca por nome, filtro por status, registro de venda fiado e pagamento, cadastro de cliente
 - Dados salvos no `localStorage` (chave `fiado-controlado-v2`) e escapados contra XSS
 
 **Site institucional**
-- Hero com mockup do painel feito sÃ³ em CSS
-- SeÃ§Ãµes: problema do caderninho, antes/depois, serviÃ§os, como funciona, preÃ§o, FAQ e CTA para o Instagram [`@fiadocontrolado`](https://www.instagram.com/fiadocontrolado/)
-- PreÃ§o de comeÃ§o: R$ 350, metade de entrada e metade na entrega, em 3 a 4 dias
+- Hero com mockup do painel feito só em CSS
+- Seções: problema do caderninho, antes/depois, serviços, como funciona, preço, FAQ e CTA para o Instagram [`@fiadocontrolado`](https://www.instagram.com/fiadocontrolado/)
+- Preço de começo: R$ 350, metade de entrada e metade na entrega, em 3 a 4 dias
 
-## PrÃ³ximos passos
+## Próximos passos
 
-- Lembrete de cobranÃ§a educado via WhatsApp
-- RelatÃ³rio mensal exportÃ¡vel (CSV/PDF)
-- SincronizaÃ§Ã£o em nuvem para usar em mais de um aparelho
+- Lembrete de cobrança educado via WhatsApp
+- Relatório mensal exportável (CSV/PDF)
+- Sincronização em nuvem para usar em mais de um aparelho
 
-## LicenÃ§a
+## Licença
 
-Uso livre para estudo e adaptaÃ§Ã£o.
+Uso livre para estudo e adaptação.
 
 ---
-Feito com capricho, preÃ§o de comeÃ§o.
+
+Feito com capricho, preço de começo.
